@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_company_form_inherit_inpe" model="ir.ui.view">
+        <field name="name">res.company.form.inherit.inpe</field>
+        <field name="model">res.company</field>
+        <field name="inherit_id" ref="base.view_company_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//notebook" position="inside">
+                <page string="INPE Barcode" name="inpe_barcode_page">
+                    <group>
+                        <field name="inpe_barcode" widget="image" string="INPE code à barres" colspan="2"/>
+                    </group>
+                    <group string="Display Options">
+                        <field name="inpe_barcode_on_invoice"/>
+                        <field name="inpe_barcode_on_quotation"/>
+                    </group>
+                </page>
+            </xpath>
+        </field>
+    </record>
+</odoo>
